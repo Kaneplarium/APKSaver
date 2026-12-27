@@ -1,0 +1,18 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APKs / Bundles (werden gebaut, nicht versioniert)
+*.apk
+*.aab
+*.apks
+
+# Betriebssystem
+.DS_Store
