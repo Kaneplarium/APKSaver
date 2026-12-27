@@ -1,0 +1,168 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.apksicherung"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <!--
+12         Alle installierten Apps auflisten (Kernfunktion dieser App).
+13         Hinweis: Google Play verlangt dafür eine Begründung.
+14    -->
+15    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+15-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:6:5-8:58
+15-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:6:22-74
+16
+17    <!--
+18         APKs installieren (Wiederherstellen). Der Nutzer muss das
+19         zusätzlich in den Android-Einstellungen erlauben.
+20    -->
+21    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+21-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:12:5-83
+21-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:12:22-80
+22
+23    <permission
+23-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.example.apksicherung.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.example.apksicherung.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:14:5-44:19
+30        android:allowBackup="true"
+30-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:15:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.15.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\9a35adb1c469a8873478b45e982fafb8\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+33-->INJECTED
+34        android:label="@string/app_name"
+34-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:16:9-41
+35        android:supportsRtl="true"
+35-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:17:9-35
+36        android:testOnly="true"
+37        android:theme="@style/Theme.ApkSicherung" >
+37-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:18:9-50
+38        <activity
+38-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:20:9-27:20
+39            android:name="com.example.apksicherung.MainActivity"
+39-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:21:13-41
+40            android:exported="true" >
+40-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:22:13-36
+41            <intent-filter>
+41-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:23:13-26:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:24:17-69
+42-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:24:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:25:17-77
+44-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:25:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <!-- Empfängt das Ergebnis einer Split-APK-Installation -->
+49        <receiver
+49-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:30:9-32:40
+50            android:name="com.example.apksicherung.InstallResultReceiver"
+50-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:31:13-50
+51            android:exported="false" />
+51-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:32:13-37
+52
+53        <!-- Stellt zwischengespeicherte APKs für den Installer bereit -->
+54        <provider
+54-->INJECTED
+55            android:name="androidx.core.content.FileProvider"
+55-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:36:13-62
+56            android:authorities="com.example.apksicherung.fileprovider"
+56-->INJECTED
+57            android:exported="false"
+57-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:38:13-37
+58            android:grantUriPermissions="true" >
+58-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:39:13-47
+59            <meta-data
+59-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:40:13-42:54
+60                android:name="android.support.FILE_PROVIDER_PATHS"
+60-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:41:17-67
+61                android:resource="@xml/file_paths" />
+61-->C:\Users\konta\Desktop\saving\app\src\main\AndroidManifest.xml:42:17-51
+62        </provider>
+63        <provider
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+64            android:name="androidx.startup.InitializationProvider"
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+65            android:authorities="com.example.apksicherung.androidx-startup"
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+66            android:exported="false" >
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+67            <meta-data
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+69                android:value="androidx.startup" />
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\konta\.gradle\caches\9.4.1\transforms\e6c3ef86220731aba13b3c941194a2eb\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\konta\.gradle\caches\9.4.1\transforms\500c12b67772a87bacb45e4125802b78\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+71-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\konta\.gradle\caches\9.4.1\transforms\500c12b67772a87bacb45e4125802b78\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+72                android:value="androidx.startup" />
+72-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\konta\.gradle\caches\9.4.1\transforms\500c12b67772a87bacb45e4125802b78\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+75                android:value="androidx.startup" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+76        </provider>
+77
+78        <receiver
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+79            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+80            android:directBootAware="false"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+81            android:enabled="true"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+82            android:exported="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+83            android:permission="android.permission.DUMP" >
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+85                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+88                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+91                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+94                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\konta\.gradle\caches\9.4.1\transforms\f4d7d3adcc1a546ec4e038212e4f3a0a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+95            </intent-filter>
+96        </receiver>
+97    </application>
+98
+99</manifest>

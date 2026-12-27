@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APK Sicherung</string>
+    <style name="Theme.ApkSicherung" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
