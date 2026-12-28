@@ -1,4 +1,4 @@
-# APK Sicherung
+# APKSaver
 
 Android-App in Kotlin mit Jetpack Compose (Material 3, modern und schlicht,
 Deutsch, Dark Mode folgt dem System) zum Sichern und Wiederherstellen von
@@ -36,7 +36,7 @@ APK-Dateien.
 
 Technik: Kotlin, Jetpack Compose, Material 3, Gradle (Kotlin DSL),
 minSdk 26, targetSdk 35, compileSdk 35. Paketname:
-`com.example.apksicherung` (bei Bedarf in `app/build.gradle.kts` und im
+`com.kaneplarium.apksaver` (bei Bedarf in `app/build.gradle.kts` und im
 Manifest anpassen).
 
 ## Berechtigungen

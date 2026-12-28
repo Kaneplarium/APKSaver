@@ -15,7 +15,7 @@
         android:allowBackup="true"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ApkSicherung">
+        android:theme="@style/Theme.APKSaver">
 
         <activity
             android:name=".MainActivity"

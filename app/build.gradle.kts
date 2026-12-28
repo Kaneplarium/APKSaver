@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.apksicherung"
+    namespace = "com.kaneplarium.apksaver"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.apksicherung"
+        applicationId = "com.kaneplarium.apksaver"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
